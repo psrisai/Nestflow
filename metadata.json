@@ -1,0 +1,6 @@
+{
+  "name": "NestFlow AI",
+  "description": "AI-powered event planning, interior design, floor plan intelligence, and interactive 3D spatial visualization studio tailored for India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
